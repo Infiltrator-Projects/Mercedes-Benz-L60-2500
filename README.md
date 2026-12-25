@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz L 60 · 2500](previewimage.png)
 
+## History
+
+The Lo 2500 joined the two-tonne Lo 2000 in the new generation of Mercedes-Benz commercial vehicles introduced in 1932. The extra half-tonne of payload mattered to an operator carrying dense goods. A fully laden 2500 could carry a quarter more freight per journey than its smaller relative.
+
+The early **Lo 2500** shared the 55 PS power rating of the lighter model. Factory records show complete platform lorries alongside bare chassis supplied for bus bodies. A coachbuilder could arrange doors, windows and seats around the requirements of a particular town or route, while the mechanical parts remained familiar to a workshop servicing delivery lorries.
+
+By 1937 the platform truck appeared in the catalogue as the L 2500 with 60 PS. The fire engines and turntable ladder in this collection illustrate another use for the chassis, carrying a permanent load of specialist equipment throughout its working life.
+
 ## Installation
 
 1. [Download 900002500.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-L60-2500/raw/refs/heads/main/production/900002500.zip).
