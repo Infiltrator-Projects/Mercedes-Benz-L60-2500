@@ -1,0 +1,297 @@
+{
+  "pack": "L60-2500",
+  "id": "900002500",
+  "repo": "Mercedes-Benz-L60-2500",
+  "vehicles": {
+    "l60_lo2500_box_truck": {
+      "name": "Mercedes-Benz Lo 2500 (L 60) - Box Truck",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz Lo 2500 (L 60) - Box Truck\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 65",
+        "$MOVEMENT_POWER_KW 40",
+        "$MOVEMENT_EMPTY_WEIGHT 2.655",
+        "$AVAILABLE 1932 1936",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_COVERED",
+        "$RESOURCE_CAPACITY 2.5"
+      ],
+      "count": 1,
+      "speed": 65.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    },
+    "l60_lo2500_bus": {
+      "name": "Mercedes-Benz Lo 2500 (L 60) - Bus",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz Lo 2500 (L 60) - Bus\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 65",
+        "$MOVEMENT_POWER_KW 40",
+        "$MOVEMENT_EMPTY_WEIGHT 3.250",
+        "$AVAILABLE 1932 1934",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 20"
+      ],
+      "count": 1,
+      "speed": 65.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    },
+    "l60_lo2500_flatbed": {
+      "name": "Mercedes-Benz Lo 2500 (L 60) - Flatbed",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz Lo 2500 (L 60) - Flatbed\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 65",
+        "$MOVEMENT_POWER_KW 40",
+        "$MOVEMENT_EMPTY_WEIGHT 2.255",
+        "$AVAILABLE 1932 1936",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$RESOURCE_CAPACITY 2.5",
+        "$CARGOVEHICLE_VISUALIZATION",
+        "min -0.9140 1.0469 0.6570",
+        "max 0.9140 1.0469 -3.2310"
+      ],
+      "count": 1,
+      "speed": 65.0,
+      "siren": false,
+      "paint": [
+        4
+      ]
+    },
+    "l60_lo2500_covered_flatbed": {
+      "name": "Mercedes-Benz Lo 2500 (L 60) - Covered Flatbed",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz Lo 2500 (L 60) - Covered Flatbed\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 65",
+        "$MOVEMENT_POWER_KW 40",
+        "$MOVEMENT_EMPTY_WEIGHT 2.450",
+        "$AVAILABLE 1935 1936",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_COVERED",
+        "$RESOURCE_CAPACITY 2.5"
+      ],
+      "count": 1,
+      "speed": 65.0,
+      "siren": false,
+      "paint": [
+        4
+      ]
+    },
+    "l60_lo2500_ladder": {
+      "name": "Mercedes-Benz Lo 2500 (L 60) - Turntable Ladder",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz Lo 2500 (L 60) - Turntable Ladder\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 60",
+        "$MOVEMENT_POWER_KW 40",
+        "$MOVEMENT_EMPTY_WEIGHT 4.170",
+        "$AVAILABLE 1938 1938",
+        "$COUNTRY 39003",
+        "$SKILL_FIRETRUCK 12"
+      ],
+      "count": 1,
+      "speed": 60.0,
+      "siren": true,
+      "paint": [
+        0
+      ]
+    },
+    "l60_los2500_fire_engine": {
+      "name": "Mercedes-Benz LoS 2500 (L 60) - Fire Engine",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz LoS 2500 (L 60) - Fire Engine\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 60",
+        "$MOVEMENT_POWER_KW 40",
+        "$MOVEMENT_EMPTY_WEIGHT 3.650",
+        "$AVAILABLE 1934 1936",
+        "$COUNTRY 39003",
+        "$SKILL_FIRETRUCK 12"
+      ],
+      "count": 1,
+      "speed": 60.0,
+      "siren": true,
+      "paint": [
+        0
+      ]
+    },
+    "l60_lod2500_ladder": {
+      "name": "Mercedes-Benz LoD 2500 (L 60) - Turntable Ladder",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz LoD 2500 (L 60) - Turntable Ladder\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 60",
+        "$MOVEMENT_POWER_KW 40",
+        "$MOVEMENT_EMPTY_WEIGHT 3.650",
+        "$AVAILABLE 1932 1936",
+        "$COUNTRY 39003",
+        "$SKILL_FIRETRUCK 12"
+      ],
+      "count": 1,
+      "speed": 60.0,
+      "siren": true,
+      "paint": [
+        0
+      ]
+    },
+    "l60_l2500_box_truck_1937": {
+      "name": "Mercedes-Benz L 2500 (L 60) - Box Truck [1937-1937]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz L 2500 (L 60) - Box Truck [1937-1937]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 65",
+        "$MOVEMENT_POWER_KW 44",
+        "$MOVEMENT_EMPTY_WEIGHT 2.745",
+        "$AVAILABLE 1937 1937",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_COVERED",
+        "$RESOURCE_CAPACITY 2.5"
+      ],
+      "count": 1,
+      "speed": 65.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    },
+    "l60_l2500_flatbed_1937": {
+      "name": "Mercedes-Benz L 2500 (L 60) - Flatbed [1937-1937]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz L 2500 (L 60) - Flatbed [1937-1937]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 65",
+        "$MOVEMENT_POWER_KW 44",
+        "$MOVEMENT_EMPTY_WEIGHT 2.345",
+        "$AVAILABLE 1937 1937",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$RESOURCE_CAPACITY 2.5",
+        "$CARGOVEHICLE_VISUALIZATION",
+        "min -0.9140 1.0469 0.5545",
+        "max 0.9140 1.0469 -3.1285"
+      ],
+      "count": 1,
+      "speed": 65.0,
+      "siren": false,
+      "paint": [
+        4
+      ]
+    },
+    "l60_l2500_box_truck_1938": {
+      "name": "Mercedes-Benz L 2500 (L 60) - Box Truck [1938-1940]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz L 2500 (L 60) - Box Truck [1938-1940]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 65",
+        "$MOVEMENT_POWER_KW 44",
+        "$MOVEMENT_EMPTY_WEIGHT 2.745",
+        "$AVAILABLE 1938 1940",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_COVERED",
+        "$RESOURCE_CAPACITY 2.5"
+      ],
+      "count": 1,
+      "speed": 65.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    },
+    "l60_l2500_flatbed_1938": {
+      "name": "Mercedes-Benz L 2500 (L 60) - Flatbed [1938-1940]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz L 2500 (L 60) - Flatbed [1938-1940]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 65",
+        "$MOVEMENT_POWER_KW 44",
+        "$MOVEMENT_EMPTY_WEIGHT 2.345",
+        "$AVAILABLE 1938 1940",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$RESOURCE_CAPACITY 2.5",
+        "$CARGOVEHICLE_VISUALIZATION",
+        "min -0.9140 1.0469 0.4755",
+        "max 0.9140 1.0469 -3.1285"
+      ],
+      "count": 1,
+      "speed": 65.0,
+      "siren": false,
+      "paint": [
+        4
+      ]
+    },
+    "l60_ls2500_fire_engine": {
+      "name": "Mercedes-Benz LS 2500 (L 60) - Fire Engine",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz LS 2500 (L 60) - Fire Engine\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 60",
+        "$MOVEMENT_POWER_KW 44",
+        "$MOVEMENT_EMPTY_WEIGHT 3.650",
+        "$AVAILABLE 1937 1940",
+        "$COUNTRY 39003",
+        "$SKILL_FIRETRUCK 12"
+      ],
+      "count": 1,
+      "speed": 60.0,
+      "siren": true,
+      "paint": [
+        0
+      ]
+    }
+  },
+  "tags": [
+    "0",
+    "3",
+    "4"
+  ],
+  "title": "Mercedes-Benz L 60 · 2500",
+  "note": "Pre-war bonneted chassis with separate mudguards, upright radiators and running boards. The passenger, freight and emergency bodies share the cab construction and chassis fittings.",
+  "gears": 4,
+  "rpm": 20
+}
