@@ -14,8 +14,8 @@ By 1937 the platform truck appeared in the catalogue as the L 2500 with 60 PS. T
 
 ## Installation
 
-1. [Download 900002500.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-L60-2500/raw/refs/heads/main/production/900002500.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900002500.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-L60-2500/raw/refs/heads/main/production/900002500.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900002500/workshopconfig.ini`.
 
 ## Vehicles

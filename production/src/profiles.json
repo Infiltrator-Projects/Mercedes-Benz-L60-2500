@@ -1,0 +1,48 @@
+{
+  "kind": "truck",
+  "map": {
+    "l60_lo2500_box_truck": "l2500",
+    "l60_lo2500_bus": "l2500",
+    "l60_lo2500_flatbed": "l2500",
+    "l60_lo2500_covered_flatbed": "l2500",
+    "l60_lo2500_ladder": "l2500",
+    "l60_los2500_fire_engine": "l2500",
+    "l60_lod2500_ladder": "l2500",
+    "l60_l2500_box_truck_1937": "l2500",
+    "l60_l2500_flatbed_1937": "l2500",
+    "l60_l2500_box_truck_1938": "l2500",
+    "l60_l2500_flatbed_1938": "l2500",
+    "l60_ls2500_fire_engine": "l2500"
+  },
+  "profiles": {
+    "l2500": {
+      "side": [
+        108,
+        86,
+        15,
+        86,
+        24,
+        66,
+        61,
+        62,
+        65,
+        46,
+        69,
+        43,
+        97,
+        43,
+        104,
+        46,
+        106,
+        59,
+        223,
+        60,
+        226,
+        81
+      ],
+      "references": [
+        "https://www.7-forum.com/bilder/news/2019/mercedes-benz_museum/IMG_9372-b_jpg.html"
+      ]
+    }
+  }
+}
